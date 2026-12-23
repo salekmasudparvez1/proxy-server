@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "A fast, single-endpoint web proxy browser built for Vercel's free tier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
